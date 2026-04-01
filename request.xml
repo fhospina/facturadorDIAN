@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:wcf="http://wcf.dian.colombia">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <wcf:SendTestSetAsync>
+         <wcf:fileName>SETP990000000.zip</wcf:fileName>
+         <wcf:contentFile>UEsDBAoAAAAAAKRYWFwAAAAAAAAAAAAAAAAKAAAAdGVzdC50eHRQSwECPwAKAAAAAACkWFhcAAAAAAAAAAAAAAAACgAkAAAAAAAAACAAAAAAAAAAdGVzdC50eHQKACAAAAAAAAEAGACAhcWD8NfZAYCFxYPw19kBgIXFg/DX2QFQSwUGAAAAAAEAAQBcAAAAJAAAAAAA</wcf:contentFile>
+         <wcf:testSetId>43c06105-8b99-4626-a0f4-3d5fa39c02f7</wcf:testSetId>
+      </wcf:SendTestSetAsync>
+   </soapenv:Body>
+</soapenv:Envelope>

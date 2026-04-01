@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+
+<cbc:ID>null1</cbc:ID>
+<cbc:IssueDate>null</cbc:IssueDate>
+<cbc:UUID schemeName="CUFE-SHA384">TESTCUFE123</cbc:UUID>
+
+<cac:AccountingCustomerParty>
+    <cac:Party>
+        <cac:PartyTaxScheme>
+            <cbc:CompanyID>null</cbc:CompanyID>
+            <cbc:RegistrationName>null</cbc:RegistrationName>
+        </cac:PartyTaxScheme>
+    </cac:Party>
+</cac:AccountingCustomerParty>
+
+<cac:TaxTotal>
+    <cbc:TaxAmount currencyID="COP">null</cbc:TaxAmount>
+</cac:TaxTotal>
+
+<cac:LegalMonetaryTotal>
+    <cbc:PayableAmount currencyID="COP">12.00</cbc:PayableAmount>
+</cac:LegalMonetaryTotal>
+
+<cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="EA">1</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="COP">null</cbc:LineExtensionAmount>
+
+    <cac:Item>
+        <cbc:Description>PRODUCTO POS</cbc:Description>
+    </cac:Item>
+
+    <cac:Price>
+        <cbc:PriceAmount currencyID="COP">null</cbc:PriceAmount>
+    </cac:Price>
+</cac:InvoiceLine>
+
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha384"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#sha384"/><DigestValue>v4v5/KEwoN1DMs5gE3+2+3mX13gIMVA53MI6PyyuwcwD8KCQpt227tmlyOqZmqld</DigestValue></Reference></SignedInfo><SignatureValue>jIYfg10wJg67Ji+gyEbNGFHmDEamUWU5s7fdOWsjN+sAj2fHMCB8+c5g0Zj0b7LwnDnBjcNstk5M&#13;
+NsMRwrAL1Yq65ua9Ro/XiKx4QlxZlH182mrdCuE89NubPnunAexHA0SttpoWnicj/3CVy6Sk4j39&#13;
+b1WzKu6YC6/NUa4zAmH/KcaR8W1I7/oef+y1WGtFfZvBpjsyN+RFGZMozjS7OdrRiXwJofUPPwm/&#13;
+h3mTmVXIGw1NbHO8auDuuo7S+sjefNNFrjzUb6NQZWt7Z0gWTQYUgK5cfXCtTQ5qz78b4yiJJXIi&#13;
+et2iO2HIzWn/A+pkr44RqhLovP7EEctxWmf39g==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHKDCCBhCgAwIBAgIITW08BeWgkrAwDQYJKoZIhvcNAQELBQAwgcUxJjAkBgNVBAMMHVNVQkNB&#13;
+IENBTUVSRklSTUEgQ09MT01CSUEgU0FTMRQwEgYDVQQFEws5MDEzMTIxMTItNDFAMD4GA1UECww3&#13;
+Q2VydGlmaWNhZG9zIFBhcmEgRmlybWEgRWxlY3Ryb25pY2EgQ2FtZXJmaXJtYSBDb2xvbWJpYTEg&#13;
+MB4GA1UECgwXQ0FNRVJGSVJNQSBDT0xPTUJJQSBTQVMxFDASBgNVBAcMC0JPR09UQSBELkMuMQsw&#13;
+CQYDVQQGEwJDTzAeFw0yNjAyMTgxODUxNDRaFw0yNzAyMTgxODUxNDNaMIHrMSYwJAYDVQQJDB1B&#13;
+diA2TiA1Mk4gMjQgVG9ycmUgMiBBcHRvIDYwMjESMBAGA1UEFBMJMzEwMzkxOTg1MS4wLAYDVQQD&#13;
+DCVTT0xVQ0lPTiBFIElOTk9WQUNJT04gVEVDTk9MT0dJQ0EgU0FTMRMwEQYDVQQFEwo5MDAzNDQz&#13;
+MDEzMRwwGgYDVQQLDBNGYWN0dXJhIEVsZWN0cm9uaWNhMS4wLAYDVQQKDCVTT0xVQ0lPTiBFIElO&#13;
+Tk9WQUNJT04gVEVDTk9MT0dJQ0EgU0FTMQ0wCwYDVQQIDARDYWxpMQswCQYDVQQGEwJDTzCCASIw&#13;
+DQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALnPwF63RGA9DSCfAy/Zw8n8gp8UfkDwD2+r95UT&#13;
+0TnjZr0JrqGj8z54N3zu+4X4ngA+QmQmr7zv6013heqU4Ca6D0/R7/Ch7XwgBmkTJgV/i4D7qPJA&#13;
+EK2/a7UDw+iJFx79X1IusOfOggjZUSITDvMpdkQyIeObs5LWySnAeZ1duuQY0YNWIV0kgGvNec40&#13;
+vHo+3ACkXUitgEm7zFlrsxUr4tZv1OhUhkViWvboIKIKTIR8J8RdALVRL2UVCw1mAcWrixDlYBSH&#13;
+uNSwQmJYrRGu2DsGFgSHIYQqEHDg5AM7mf97Kt9050gs3z1iIgNEFzBRHF2erjz0MviigSxpbIMC&#13;
+AwEAAaOCAvIwggLuMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUwI+fa5UZVlE1nlSYxneX/SXY&#13;
+9s0wWwYIKwYBBQUHAQEETzBNMEsGCCsGAQUFBzABhj9odHRwOi8vcGtpY29sLmNhbWVyZmlybWFj&#13;
+b2xvbWJpYS5jby9lamJjYS9wdWJsaWN3ZWIvc3RhdHVzL29jc3AwFQYDVR0RBA4wDIgKKwYBBAGB&#13;
+hy4eCzAnBgNVHSUEIDAeBggrBgEFBQcDAgYIKwYBBQUHAwQGCCsGAQUFBwMBMIIB7wYDVR0fAQH/&#13;
+BIIB4zCCAd8wggHboIIBCaCCAQWGggEBaHR0cDovL3BraWNvbC5jYW1lcmZpcm1hY29sb21iaWEu&#13;
+Y28vZWpiY2EvcHVibGljd2ViL3dlYmRpc3QvY2VydGRpc3Q/Y21kPWNybCZpc3N1ZXI9Q04lM0RT&#13;
+VUJDQStDQU1FUkZJUk1BK0NPTE9NQklBK1NBUyUyQ1NOJTNEOTAxMzEyMTEyLTQlMkNPVSUzRENl&#13;
+cnRpZmljYWRvcytQYXJhK0Zpcm1hK0VsZWN0cm9uaWNhK0NhbWVyZmlybWErQ29sb21iaWElMkNP&#13;
+JTNEQ0FNRVJGSVJNQStDT0xPTUJJQStTQVMlMkNMJTNEQk9HT1RBK0QuQy4lMkNDJTNEQ0+igcuk&#13;
+gcgwgcUxJjAkBgNVBAMMHVNVQkNBIENBTUVSRklSTUEgQ09MT01CSUEgU0FTMQswCQYDVQQGEwJD&#13;
+TzEUMBIGA1UEBwwLQk9HT1RBIEQuQy4xIDAeBgNVBAoMF0NBTUVSRklSTUEgQ09MT01CSUEgU0FT&#13;
+MUAwPgYDVQQLDDdDZXJ0aWZpY2Fkb3MgUGFyYSBGaXJtYSBFbGVjdHJvbmljYSBDYW1lcmZpcm1h&#13;
+IENvbG9tYmlhMRQwEgYDVQQFEws5MDEzMTIxMTItNDAdBgNVHQ4EFgQUsD7cGjcwz1fkhuBC3etI&#13;
+IqFkOaAwDgYDVR0PAQH/BAQDAgXgMA0GCSqGSIb3DQEBCwUAA4IBAQAmjseVjdBL7aNFNJVjeIAU&#13;
+3KuKas4DreOwhChZn6rqDHKZ7SAB3fDSdP8wOG2YjQaH9ZJVaqBRV6UDuICt9i210XQE/sfhebGT&#13;
+KCh4/g26gRuFR/yg/9Cy8b/x/9rNUb1vn7aZMPXPsTNqRdw9cJgFgudECTtbtxmD6ZOtlMEXZt9L&#13;
+VmpuoUMrNqYnduF9cV/WGh3Tql4JmPGFuZlXo9ziYnJhtvbtKSgWdBJl50tcxDcySg7ZgGGlgxGi&#13;
+a3obEyGrLfujbo1jR4D7Ha/S+2Mc62Q0f679gVqviMB5MyYL38SrL4i36yCWzqZTbFEBB7BkxIer&#13;
+t9QAFnUueu5S3zPL</X509Certificate></X509Data></KeyInfo></Signature></Invoice>

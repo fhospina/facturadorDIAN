@@ -1,0 +1,27 @@
+server:
+  port: 8085
+
+cxf:
+  path: /services	
+
+dian:
+  keystore:
+    alias: solucion e innovacion tecnologica sas
+    password: ercjKcNmIWfBalVo
+  habilitacion:
+    url: https://vpfe-hab.dian.gov.co/WcfDianCustomerServices.svc
+  produccion:
+    url: https://vpfe.dian.gov.co/WcfDianCustomerServices.svc
+  testSetId: 43c06105-8b99-4626-a0f4-3d5fa39c02f7
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3309/facturacion
+    username: root
+    password: Pall.pos2301
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  profiles:
+    active: habilitacion
