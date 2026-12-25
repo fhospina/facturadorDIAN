@@ -8,3 +8,5 @@
       </wcf:SendTestSetAsync>
    </soapenv:Body>
 </soapenv:Envelope>
+
+curl -X POST https://vpfe-hab.dian.gov.co/WcfDianCustomerServices.svc -H "Content-Type: application/soap+xml; charset=utf-8" -H "Accept: application/soap+xml" -d @request-soap12.xml --ssl-no-revoke -v

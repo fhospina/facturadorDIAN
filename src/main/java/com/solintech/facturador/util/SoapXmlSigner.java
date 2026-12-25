@@ -515,7 +515,7 @@ public class SoapXmlSigner {
         StringWriter writer = new StringWriter();
         transformer.transform(new DOMSource(doc), new StreamResult(writer));
         boolean firmaValida = signature.checkSignatureValue(certificate);
-        System.out.println("✅ Firma válida localmente: " + firmaValida);
+        //System.out.println("✅ Firma válida localmente: " + firmaValida);
 
         if (firmaValida) {
             System.out.println("✅ La firma es correcta. El error debe ser otro (timestamp, formato, etc)");
@@ -523,14 +523,14 @@ public class SoapXmlSigner {
             System.out.println("❌ La firma NO es válida. Problema en la generación de la firma");
         }
         String xmlFirmado = writer.toString().replace("&#13;", "");;
-        System.out.println("🔍SOAP XML generado:");
-        System.out.println(xmlFirmado);        
+        //System.out.println("🔍SOAP XML generado:");
+        //System.out.println(xmlFirmado);        
         return xmlFirmado;
     }
     
     public static void validarCertificadoDIAN(X509Certificate certificate) {
         try {
-            System.out.println("🔐 VALIDACIÓN COMPLETA CERTIFICADO DIAN");
+            /*System.out.println("🔐 VALIDACIÓN COMPLETA CERTIFICADO DIAN");
             System.out.println("========================================");
             
             // Datos básicos
@@ -542,11 +542,11 @@ public class SoapXmlSigner {
             System.out.println("   Sujeto: " + certificate.getSubjectX500Principal().getName());
             System.out.println("   Válido desde: " + certificate.getNotBefore());
             System.out.println("   Válido hasta: " + certificate.getNotAfter());
-            
+            */
             // Validar fechas
             try {
                 certificate.checkValidity();
-                System.out.println("✅ Fechas de validez correctas");
+                //System.out.println("✅ Fechas de validez correctas");
             } catch (Exception e) {
                 System.out.println("❌ Certificado fuera de validez: " + e.getMessage());
             }
@@ -555,9 +555,9 @@ public class SoapXmlSigner {
             String issuer = certificate.getIssuerX500Principal().getName();
             if (issuer.contains("DIAN") || issuer.contains("ANDA") || 
                 issuer.contains("CERTICAMARA") || issuer.contains("CAMERFIRMA")) {
-                System.out.println("✅ Emisor autorizado por DIAN");
+                //System.out.println("✅ Emisor autorizado por DIAN");
             } else {
-                System.out.println("⚠️ Emisor no reconocido: " + issuer);
+                //System.out.println("⚠️ Emisor no reconocido: " + issuer);
             }
             
             // Verificar NIT en el sujeto (debe tener 9-10 dígitos)
@@ -565,23 +565,23 @@ public class SoapXmlSigner {
             java.util.regex.Pattern pattern = java.util.regex.Pattern.compile("\\b\\d{9,10}\\b");
             java.util.regex.Matcher matcher = pattern.matcher(subject);
             if (matcher.find()) {
-                System.out.println("✅ NIT encontrado: " + matcher.group());
+                //System.out.println("✅ NIT encontrado: " + matcher.group());
             } else {
-                System.out.println("⚠️ No se encontró NIT en el certificado");
+                //System.out.println("⚠️ No se encontró NIT en el certificado");
             }
             
             // Verificar extensiones
-            verificarExtensionesDIAN(certificate);
+            //verificarExtensionesDIAN(certificate);
             
             // Validar propósito de firma
-            System.out.println("\n📌 PROPÓSITO:");
+            //System.out.println("\n📌 PROPÓSITO:");
             List<String> extendedKeyUsage = certificate.getExtendedKeyUsage();
             if (extendedKeyUsage != null) {
                 for (String usage : extendedKeyUsage) {
                     if (usage.contains("1.3.6.1.5.5.7.3.4") || usage.contains("emailProtection")) {
-                        System.out.println("✅ Certificado apto para firma digital");
+                     //   System.out.println("✅ Certificado apto para firma digital");
                     } else if (usage.contains("1.3.6.1.5.5.7.3.2") || usage.contains("clientAuth")) {
-                        System.out.println("⚠️ Certificado para autenticación, no para firma");
+                    //    System.out.println("⚠️ Certificado para autenticación, no para firma");
                     }
                 }
             }
@@ -598,11 +598,12 @@ public class SoapXmlSigner {
         // 2.5.29.15 - KeyUsage
         boolean[] keyUsage = cert.getKeyUsage();
         if (keyUsage != null) {
+        	/*
             System.out.println("✅ KeyUsage presente:");
             System.out.println("   - digitalSignature: " + keyUsage[0]);
             System.out.println("   - nonRepudiation: " + keyUsage[1]);
             System.out.println("   - keyEncipherment: " + keyUsage[2]);
-            
+            */
             // DIAN requiere digitalSignature y nonRepudiation
             if (keyUsage[0] && keyUsage[1]) {
                 System.out.println("✅ KeyUsage cumple requisitos DIAN");
